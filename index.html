@@ -9,35 +9,36 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --accent:#4b4fa6; --accent-d:#2e2a5a; --accent-l:#eeeef8;
-  --ink:#1f2430; --muted:#5b6474; --line:#e3e6ee; --side:#f6f0e6;
+  --accent:#1F2F4A; --accent-d:#4A2C1D; --terra:#9A4F2C; --accent-l:#E3E8F0;
+  --ink:#2B2122; --muted:#5f5658; --line:#ece4e2; --side:#E9DCCB;
 }
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);background:#fff;
   font-family:"Source Sans 3","Source Sans Pro","Helvetica Neue",Arial,sans-serif;
-  font-size:18px;line-height:1.55}
+  font-size:18px;line-height:1.55;
+  background:linear-gradient(90deg,var(--side) calc(max(0px,50% - 590px) + 304px),#fff 0) fixed}
 a{color:var(--accent)}
 
-.layout{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:300px 1fr;gap:64px;padding:0 32px}
+.layout{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:240px 1fr;gap:64px;padding:0 32px}
 
 /* sidebar */
 aside{position:sticky;top:0;align-self:start;height:100vh;padding:56px 0 32px;display:flex;flex-direction:column}
-aside img.me{width:180px;height:180px;border-radius:50%;object-fit:cover;
-  border:5px solid var(--side);box-shadow:0 8px 24px rgba(46,42,90,.15)}
-aside h1{margin:22px 0 0;font-size:38px;font-weight:800;line-height:1.05;letter-spacing:-.015em;color:var(--accent-d)}
+aside img.me{width:160px;height:160px;border-radius:50%;object-fit:cover;
+  border:5px solid #fff;box-shadow:0 8px 24px rgba(74,44,29,.15)}
+aside h1{margin:22px 0 0;font-size:34px;font-weight:800;line-height:1.05;letter-spacing:-.015em;color:var(--accent-d)}
 aside .sub{margin-top:8px;color:var(--muted);font-size:17px;line-height:1.4}
 aside .logos{display:flex;gap:14px;align-items:center;margin-top:14px}
 aside .logos img{height:34px}
 .pills{margin-top:22px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
-.pills a{display:inline-flex;align-items:center;gap:8px;color:var(--accent-d);text-decoration:none;font-weight:700;font-size:15.5px;
-  border:1.5px solid #cfd0e8;padding:5px 14px 5px 11px;border-radius:999px;transition:.15s;background:#fff}
-.pills a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.pills a{display:inline-flex;align-items:center;gap:8px;color:var(--terra);text-decoration:none;font-weight:700;font-size:15.5px;
+  border:1.5px solid #d6b9a3;padding:5px 14px 5px 11px;border-radius:999px;transition:.15s;background:#fff}
+.pills a:hover{background:var(--terra);border-color:var(--terra);color:#fff}
 .pills svg{width:17px;height:17px;fill:currentColor;flex:none}
 
 /* content */
 main{padding:56px 0 40px;min-width:0}
 .intro p{margin:0 0 14px;font-size:19px}
-.mail{font-weight:700;color:var(--accent)}
+.mail{font-weight:700;color:var(--terra)}
 h2{margin:48px 0 18px;font-size:15px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);
   padding-bottom:8px;border-bottom:2px solid var(--accent-l)}
 
@@ -56,7 +57,7 @@ h2{margin:48px 0 18px;font-size:15px;font-weight:800;letter-spacing:.12em;text-t
 .item .a b{color:var(--ink)}
 .btns{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
 .btns a,.btns summary{font-size:13.5px;font-weight:700;color:var(--accent);text-decoration:none;cursor:pointer;
-  border:1.5px solid #cfd0e8;padding:1px 10px;border-radius:6px;list-style:none;background:#fff}
+  border:1.5px solid #c5ccd9;padding:1px 10px;border-radius:6px;list-style:none;background:#fff}
 .btns a:hover,.btns summary:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .btns summary::-webkit-details-marker{display:none}
 details[open] summary{background:var(--accent);color:#fff;border-color:var(--accent)}
@@ -66,6 +67,8 @@ details[open] summary{background:var(--accent);color:#fff;border-color:var(--acc
 footer{margin-top:56px;color:var(--muted);font-size:14px}
 
 @media (max-width:860px){
+  body{background:#fff}
+  aside{background:var(--side);margin:0 -20px;padding-left:20px;padding-right:20px;padding-bottom:24px}
   .layout{grid-template-columns:1fr;gap:0;padding:0 20px}
   aside{position:static;height:auto;padding:40px 0 8px;align-items:center;text-align:center}
   .pills{flex-direction:row;flex-wrap:wrap;justify-content:center}
@@ -94,7 +97,7 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
   <main>
     <div class="intro">
       <p>My name is Emma Gauillard. I am a PhD student at Sorbonne University, in the MLIA/ISIR team. Supervised by Patrick Gallinari, my PhD is focusing on modeling physical systems described by PDEs, using machine learning and physical models.</p>
-      <p>I am first trying to understand/improve neural surrogates behaviours on long term rollouts.</p>
+      <p>I am first trying to understand and improve neural surrogates behaviours on long term rollouts.</p>
       <p>If you are interested in collaborating with me, please email me at <span class="mail">emmagauillard[at]isir.upmc.fr</span></p>
     </div>
 
@@ -127,9 +130,8 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
       </div>
       <div class="abs" hidden>Neural surrogates developed to solve PDE are often built on the <b>autoregressive scheme</b>. In this blog,
         <ul>
-          <li>We first identify common failure modes of this scheme and present the usual evaluation framework.</li>
+          <li>We identify common failure modes of this scheme and present the usual evaluation framework.</li>
           <li>We study the methods that aim to improve long term rollouts of autoregressive surrogates, and build a map that sorts them into six families. The map is not exhaustive : the aim is to add new or missing references collaboratively.</li>
-          <li>For each family, we give a step-by-step scheme, a common loss to compare its methods, and its limitations.</li>
         </ul></div>
     </div>
 
