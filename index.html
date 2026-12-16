@@ -16,7 +16,7 @@
 body{margin:0;color:var(--ink);background:#fff;
   font-family:"Source Sans 3","Source Sans Pro","Helvetica Neue",Arial,sans-serif;
   font-size:18px;line-height:1.55;
-  background:linear-gradient(90deg,var(--side) calc(max(0px,50% - 590px) + 304px),#fff 0) fixed}
+  background:linear-gradient(90deg,#fff calc(max(0px,50% - 590px) + 304px),#eee2dc 0 calc(max(0px,50% - 590px) + 305px),#faf1ee 0) fixed}
 a{color:var(--accent)}
 
 .layout{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:240px 1fr;gap:64px;padding:0 32px}
@@ -24,7 +24,7 @@ a{color:var(--accent)}
 /* sidebar */
 aside{position:sticky;top:0;align-self:start;height:100vh;padding:56px 0 32px;display:flex;flex-direction:column}
 aside img.me{width:160px;height:160px;border-radius:50%;object-fit:cover;
-  border:5px solid #fff;box-shadow:0 8px 24px rgba(74,44,29,.15)}
+  border:5px solid #f3e6e1;box-shadow:0 8px 24px rgba(74,44,29,.15)}
 aside h1{margin:22px 0 0;font-size:34px;font-weight:800;line-height:1.05;letter-spacing:-.015em;color:var(--accent-d)}
 aside .sub{margin-top:8px;color:var(--muted);font-size:17px;line-height:1.4}
 aside .logos{display:flex;gap:14px;align-items:center;margin-top:14px}
@@ -67,8 +67,8 @@ details[open] summary{background:var(--accent);color:#fff;border-color:var(--acc
 footer{margin-top:56px;color:var(--muted);font-size:14px}
 
 @media (max-width:860px){
-  body{background:#fff}
-  aside{background:var(--side);margin:0 -20px;padding-left:20px;padding-right:20px;padding-bottom:24px}
+  body{background:#faf1ee}
+  aside{background:#fff;border-bottom:1px solid #eee2dc;margin:0 -20px;padding-left:20px;padding-right:20px;padding-bottom:24px}
   .layout{grid-template-columns:1fr;gap:0;padding:0 20px}
   aside{position:static;height:auto;padding:40px 0 8px;align-items:center;text-align:center}
   .pills{flex-direction:row;flex-wrap:wrap;justify-content:center}
@@ -110,6 +110,7 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
         <div class="a"><b>Emma Gauillard</b>, Armand Kassaï Koupaï, Etienne Meunier, Patrick Gallinari</div>
         <div class="btns">
           <a href="https://openreview.net/pdf?id=oHosBud86U">PDF</a>
+          <a href="files/anatomy-rollout-error-poster.pdf">Poster</a>
           <details><summary>Abstract</summary></details>
         </div>
       </div>
